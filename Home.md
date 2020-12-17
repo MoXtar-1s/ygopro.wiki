@@ -1,0 +1,1 @@
+See the original [wiki](https://github.com/Fluorohydride/ygopro/wiki).
